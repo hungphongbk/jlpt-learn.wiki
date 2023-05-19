@@ -55,7 +55,7 @@ Add new word dialog. For the convenience, I using both Jisho & [JDict](https://j
 
 ### 2/ Mobile app
 
-> I'm totally new in Flutter. The reason why I choose Flutter for implementation just for experience as I would like to learning new programming language, new platform. The same with Swift/iOS.
+> I'm totally new in Flutter. The reason why I choose Flutter to implement just for build-up experiences as I would like to learning new programming language, new platform. The same with Swift/iOS.
 
 Repo Repo [https://github.com/hungphongbk/jlpt-learn-mobile](https://github.com/hungphongbk/jlpt-learn-mobile)
 
