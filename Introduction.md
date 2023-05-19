@@ -34,13 +34,13 @@ Repo [https://github.com/hungphongbk/jlpt-learn](https://github.com/hungphongbk/
 - **Redis** for caching GraphQL resolvers temporarily, helps me a lot on reduce firestore metrics insight and also reduce GQL API calls speed.
 - UI is very simple, based on **Chakra UI** [https://chakra-ui.com/](https://chakra-ui.com/)
 
-<img width="920" alt="image" src="https://github.com/hungphongbk/jlpt-learn/assets/9527131/b6c1e8dd-40d4-4d66-902c-39a159fe7089">
+<img width="640" alt="image" src="https://github.com/hungphongbk/jlpt-learn/assets/9527131/b6c1e8dd-40d4-4d66-902c-39a159fe7089">
 
 Tags were organized hierachily (like inside `Minna No Nihongo` has children `第一課,第二課,...` etc
 
 #### Screenshots
 
-<img width="960" alt="image" src="https://github.com/hungphongbk/jlpt-learn/assets/9527131/63256a9b-b057-468e-89df-716e92461a7e">
+<img width="640" alt="image" src="https://github.com/hungphongbk/jlpt-learn/assets/9527131/63256a9b-b057-468e-89df-716e92461a7e">
 
 Vocabulary management. It was organized by tags on the left side.
 
