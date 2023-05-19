@@ -32,7 +32,7 @@ Repo [https://github.com/hungphongbk/jlpt-learn](https://github.com/hungphongbk/
 
 - **Firebase / Firestore** as database *since this project in a quick, simple & speedy way ("instant noodles way" - Vietnamese often said). But I think one day data as big as reaches out to Firebase free-plan barrier I will migrate & setup everything on my own.*
 - **Redis** for caching GraphQL resolvers temporarily, helps me a lot on reduce firestore metrics insight and also reduce GQL API calls speed.
-- UI is very simple, based on **Chakra UI** [https://chakra-ui.com/](https://chakra-ui.com/)
+- UI is very simple, based on **Chakra UI** [https://chakra-ui.com/](https://chakra-ui.com/) and **TailwindCss** [https://tailwindcss.com/](https://tailwindcss.com/)
 
 <img width="640" alt="image" src="https://github.com/hungphongbk/jlpt-learn/assets/9527131/b6c1e8dd-40d4-4d66-902c-39a159fe7089">
 
