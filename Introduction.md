@@ -8,7 +8,7 @@ At first, I started learning Japanese one year ago (let me keep the reason priva
 
 I have so various of learning sources: Official books (Minna No Nihongo, Soumatome), online dictionaries (Jisho, Mazii), and also my teacher and only one Japanese friend who can helps me improve significantly my kaiwa (reality conversation).
 
-After several months I see one big problem is memorizes its vocabulary. And since the first time I use Duolingo for another learning source, I really like the game I called "match words", it really helps me a lot on remember better.
+After several months I see one big problem is memorizes its vocabulary. And since the first time I use Duolingo as another conveniently studying material, I really like the game I called "match words", it really helps me a lot on remember better.
 
 But there is no tools which have the same function as Duolingo were build based on Minna No Nihongo & JLPT program as I spend a quite long time to research. So that's how this project inspired.
 
